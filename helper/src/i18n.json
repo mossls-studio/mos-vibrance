@@ -1,0 +1,31 @@
+{
+  "category": {
+    "zh": "MOS 调色",
+    "en": "MOS Color"
+  },
+  "name": {
+    "zh": "mos_色彩鲜艳",
+    "en": "mos_vibrance"
+  },
+  "description": {
+    "zh": "线性光单色发光着色与鲜艳度增强插件（对标 Video Copilot Color Vibrance）：面向光效、能量特效、枪口火光与高对比灰度素材，支持平滑高光泛白滚降、Rec.709 亮度保持与智能去黑底透明通道。",
+    "en": "Linear-light single-hue luminous colorization and vibrance effect (Video Copilot Color Vibrance replica): tailored for glows, energy VFX, muzzle flashes, and high-contrast grayscale plates with smooth highlight-to-white rolloff, Rec.709 luminance preservation, and clean unmult matte alpha."
+  },
+  "groups": {},
+  "params": {
+    "color": { "name": { "zh": "颜色", "en": "Color" } },
+    "vibrance": { "name": { "zh": "鲜艳度 %", "en": "Vibrance %" } },
+    "brightness": { "name": { "zh": "亮度 %", "en": "Brightness %" } },
+    "gamma": { "name": { "zh": "伽马", "en": "Gamma" } },
+    "preserve_luminance": { "name": { "zh": "保留亮度", "en": "Preserve Luminance" } },
+    "invert": { "name": { "zh": "反转", "en": "Invert" } },
+    "matte_alpha": {
+      "name": { "zh": "透明遮罩", "en": "Matte Alpha" },
+      "options": {
+        "zh": ["关闭", "开启", "保留原透明"],
+        "en": ["Off", "On", "Preserve"]
+      }
+    },
+    "mix": { "name": { "zh": "混合 %", "en": "Mix %" } }
+  }
+}
